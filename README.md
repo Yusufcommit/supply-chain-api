@@ -1,7 +1,9 @@
 # Supply Chain API (FastAPI)
 
-Live docs: (add your deployed /docs link here)
-
+Live docs: https://supply-chain-api-fc5u.onrender.com/docs
+- Register a user
+- Login to get a token
+- Create, read, update, delete supply chain items
 ## Features
 - JWT auth (register/login)
 - Items CRUD (create/list/get/update/delete)
